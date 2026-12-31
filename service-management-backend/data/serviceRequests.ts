@@ -1,0 +1,32 @@
+export const serviceRequests = [
+    {
+        id: "1",
+        ticketNumber: "TKT-001",
+        title: "Network Connectivity Issue",
+        departmentName: "IT Support",
+        priority: "High",
+        statusColor: "pending",
+        statusName: "Pending",
+        createdAt: new Date().toISOString(),
+    },
+    {
+        id: "2",
+        ticketNumber: "TKT-002",
+        title: "Keyboard Replacement",
+        departmentName: "Hardware",
+        priority: "Low",
+        statusColor: "completed",
+        statusName: "Completed",
+        createdAt: new Date().toISOString(),
+    },
+    {
+        id: "3",
+        ticketNumber: "TKT-003",
+        title: "Software Installation",
+        departmentName: "IT Support",
+        priority: "Medium",
+        statusColor: "in-progress",
+        statusName: "In Progress",
+        createdAt: new Date().toISOString(),
+    },
+];

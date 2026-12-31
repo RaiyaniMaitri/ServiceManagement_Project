@@ -1,0 +1,35 @@
+{
+  "name": "service-management",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:backend": "cd backend && npx ts-node-dev --respawn server.ts",
+    "dev:all": "concurrently \"npm run dev\" \"npm run dev:backend\"",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@prisma/client": "^7.4.2",
+    "clsx": "latest",
+    "lucide-react": "latest",
+    "next": "15.1.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "recharts": "latest",
+    "tailwind-merge": "latest"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "latest",
+    "@types/node": "latest",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "concurrently": "latest",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "prisma": "7.4.2",
+    "tailwindcss": "latest",
+    "typescript": "latest"
+  }
+}

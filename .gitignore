@@ -1,0 +1,20 @@
+# Node modules
+**/node_modules/
+
+# Environment files
+**/.env
+**/.env.*
+
+# Build files
+**/dist/
+**/build/
+
+# Logs
+*.log
+
+# Dependencies
+**/vendor/
+
+# IDE files
+.vscode/
+.idea/
